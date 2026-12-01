@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-11-30T05:35:22.954Z",
-  "total_count": 517,
+  "last_updated": "2026-12-01T13:32:27.329Z",
+  "total_count": 518,
   "entries": [
+    {
+      "date": "2026-12-01",
+      "hour": "21",
+      "file_json": "2026/12/01/content_2026-12-01_21.json",
+      "file_md": "2026/12/01/content_2026-12-01_21.md"
+    },
     {
       "date": "2026-11-30",
       "hour": "13",
